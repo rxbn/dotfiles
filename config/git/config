@@ -8,6 +8,10 @@
   rebase = true
 [fetch]
   prune = true
+[tag]
+  sort = version:refname
+[versionsort]
+  suffix = -
 [diff]
   colorMoved = zebra
 [push]
