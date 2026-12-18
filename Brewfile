@@ -7,10 +7,14 @@ brew "xz"
 brew "tree"
 # Automate deployment, configuration, and upgrading
 brew "ansible"
+# Fast, lightweight CLI for App Store Connect
+brew "asc"
 # Bourne-Again SHell, a UNIX command interpreter
 brew "bash"
 # CLI to install, manage & troubleshoot Kubernetes clusters running Cilium
 brew "cilium-cli"
+# Statistics utility to count lines of code
+brew "cloc"
 # Utility that creates projects from templates and maintains the cruft afterwards
 brew "cruft"
 # Load/unload environment variables based on $PWD
@@ -67,8 +71,6 @@ brew "lua"
 brew "luarocks"
 # Mac App Store command-line interface
 brew "mas"
-# Replacement for ls, cp and other commands for object storage
-brew "minio-mc"
 # Simple tool to make locally trusted development certificates
 brew "mkcert"
 # Deep clean and optimize your Mac
@@ -95,6 +97,8 @@ brew "ripgrep"
 brew "sops"
 # Cross-shell prompt for astronauts
 brew "starship"
+# Opinionated Lua code formatter
+brew "stylua"
 # User interface to the TELNET protocol
 brew "telnet"
 # Official tldr client written in Rust
@@ -119,7 +123,7 @@ brew "yt-dlp"
 brew "zsh-autosuggestions"
 # Fish shell like syntax highlighting for zsh
 brew "zsh-syntax-highlighting"
-# Flux CLI
+# CLI for GitOps continuous delivery
 brew "fluxcd/tap/flux"
 # Password manager that keeps all passwords secure behind one password
 cask "1password"
@@ -127,18 +131,12 @@ cask "1password"
 cask "1password-cli"
 # AeroSpace is an i3-like tiling window manager for macOS
 cask "nikitabobko/tap/aerospace"
-# Professional graphic design software
-cask "affinity-designer"
-# Professional image editing software
-cask "affinity-photo"
-# Professional desktop publishing software
-cask "affinity-publisher"
+# OpenAI's official ChatGPT desktop app
+cask "chatgpt"
 # Simple CLI tool to fetch GitLab CI variables and output them as exportable environment variables.
 cask "containeroo/tap/ci-thief"
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
-# OpenAI's Codex desktop app for managing coding agents
-cask "codex-app"
 # Voice and text chat software
 cask "discord"
 # App to build and share containerised applications and microservices
@@ -182,3 +180,4 @@ krew "node-shell"
 krew "resource-capacity"
 krew "tree"
 krew "virt"
+npm "cf"

@@ -40,4 +40,5 @@ export HOMEBREW_NO_ENV_HINTS=1
 
 # Starship
 export STARSHIP_CONFIG="${HOME}/.config/starship/starship.toml"
+
 # vi: ft=zsh
